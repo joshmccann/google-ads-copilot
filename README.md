@@ -9,7 +9,7 @@ hard safety gate so nothing spends or changes without your explicit go.
 It does the job an agency charges $2–5k/month for. You run it in Claude Code (or
 any Claude that supports skills) for the cost of the API calls.
 
-> Built by [**By Noon**](https://bynoon.ai) / monopolymccann. Free to use and share.
+> Built by [**ByNoon**](https://bynoon.ai) / monopolymccann. Free to use and share.
 
 ---
 
