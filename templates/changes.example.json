@@ -1,0 +1,37 @@
+{
+  "_comment": "A batch of kill/scale/fix changes from your audit. Run apply_changes.py (dry run first, then --execute only after the owner approves). IDs come from data/snapshot_*.json. Delete _comment before use.",
+  "changes": [
+    {
+      "action": "add_negative",
+      "campaign_id": "111111111",
+      "text": "free",
+      "match": "PHRASE",
+      "note": "£180 spent, 0 conv on 'free ...' terms"
+    },
+    {
+      "action": "pause_keyword",
+      "ad_group_id": "222222222",
+      "criterion_id": "333333333",
+      "note": "£240 / 0 conv / 61 clicks - clear loser"
+    },
+    {
+      "action": "pause_ad",
+      "ad_group_id": "222222222",
+      "ad_id": "444444444",
+      "note": "worst of 3 RSAs, CPA 3x the group average"
+    },
+    {
+      "action": "set_keyword_bid",
+      "ad_group_id": "555555555",
+      "criterion_id": "666666666",
+      "cpc_bid": 4.5,
+      "note": "top converter losing to rank - raise bid"
+    },
+    {
+      "action": "set_budget",
+      "campaign_id": "777777777",
+      "daily_budget": 60.0,
+      "note": "ROAS 5.1x, 18% budget-lost IS - scale +25%"
+    }
+  ]
+}

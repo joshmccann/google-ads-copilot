@@ -1,0 +1,59 @@
+{
+  "_comment": "Fill from your audit + keyword + competitor work, then run build_campaign.py (dry run first). See references/build-ads.md. Delete the _comment lines before use.",
+  "campaign": {
+    "name": "Search - Kitchen Fitters - London",
+    "channel": "SEARCH",
+    "daily_budget": 40.0,
+    "bidding": "MAXIMIZE_CONVERSIONS",
+    "target_cpa": null,
+    "target_roas": null,
+    "start_paused": true,
+    "networks": { "search": true, "search_partners": false, "content": false }
+  },
+  "ad_groups": [
+    {
+      "name": "Kitchen Fitters",
+      "cpc_bid": 3.0,
+      "keywords": [
+        { "text": "kitchen fitters london", "match": "PHRASE" },
+        { "text": "kitchen fitters near me", "match": "PHRASE" },
+        { "text": "kitchen installation london", "match": "EXACT" }
+      ],
+      "negatives": [
+        { "text": "jobs", "match": "BROAD" },
+        { "text": "diy", "match": "BROAD" },
+        { "text": "courses", "match": "BROAD" },
+        { "text": "salary", "match": "BROAD" }
+      ],
+      "ads": [
+        {
+          "final_url": "https://example.com/kitchen-fitting",
+          "path1": "kitchens",
+          "path2": "london",
+          "headlines": [
+            "Kitchen Fitters London",
+            "Expert Kitchen Installation",
+            "Fitted Kitchens, Done Right",
+            "Rated 4.9 by 800+ Clients",
+            "10-Year Workmanship Warranty",
+            "Free Design Consultation",
+            "Fixed Quote, No Surprises",
+            "Finished On Time, Every Time",
+            "Family-Run, Fully Insured",
+            "£500 Off This Month",
+            "Book Your Free Survey",
+            "Serving All of London",
+            "From Design to Fitting",
+            "Trusted Local Kitchen Fitters"
+          ],
+          "descriptions": [
+            "Bespoke fitted kitchens installed by trusted local experts. Free design consult.",
+            "Fixed quotes, 10-year warranty, finished on time. Get your free survey today.",
+            "Rated 4.9 stars by 800+ London homeowners. Fully insured, family-run team.",
+            "From first sketch to final fit. Book a free design consultation this week."
+          ]
+        }
+      ]
+    }
+  ]
+}

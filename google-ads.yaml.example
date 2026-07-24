@@ -1,0 +1,28 @@
+# Copy this file to  google-ads.yaml  (same folder) and fill in your values.
+# google-ads.yaml is gitignored so your secrets never get committed.
+# Full walkthrough: references/setup.md
+
+# 1. Developer token — from your Google Ads MANAGER (MCC) account:
+#    Tools & Settings > Setup > API Center. New accounts start with a "test"
+#    token that only works against test accounts; apply for Basic Access to
+#    run against real accounts (usually approved same day).
+developer_token: INSERT_DEVELOPER_TOKEN
+
+# 2. OAuth2 desktop-app credentials — from Google Cloud Console:
+#    APIs & Services > Credentials > Create Credentials > OAuth client ID >
+#    "Desktop app". Enable the "Google Ads API" for the project first.
+client_id: INSERT_OAUTH_CLIENT_ID.apps.googleusercontent.com
+client_secret: INSERT_OAUTH_CLIENT_SECRET
+
+# 3. Refresh token — generate it once with the helper:
+#       python3 scripts/generate_refresh_token.py
+#    (or Google's oauth flow). It authorizes THIS tool to act as you.
+refresh_token: INSERT_REFRESH_TOKEN
+
+# 4. Login customer id — ONLY if you access accounts through a manager (MCC)
+#    account. It's the MCC's 10-digit id, no dashes. Delete this line if you
+#    log straight into a single account.
+login_customer_id: INSERT_MCC_ID_NO_DASHES
+
+# Leave this as-is.
+use_proto_plus: True

@@ -1,0 +1,20 @@
+# Secrets — never commit
+google-ads.yaml
+*.yaml.local
+
+# Account data snapshots (may contain client spend/PII)
+data/*.json
+!data/.gitkeep
+
+# Working spec/plan files you generate per session
+my_spec.json
+changes.json
+*_spec.json
+*_changes.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
